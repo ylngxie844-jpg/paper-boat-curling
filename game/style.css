@@ -1,0 +1,26 @@
+/* Paper Boat Curling — page chrome. The rink itself is drawn on canvas. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: #0b1622 radial-gradient(1200px 700px at 50% 30%, #17314a 0%, #0b1622 70%);
+  font-family: Georgia, "Times New Roman", serif;
+  color: #eaf2f8;
+}
+#stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 12px;
+}
+#rink {
+  width: min(1280px, 98vw);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(180, 220, 245, 0.25);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+}
+#fallback { text-align: center; }
